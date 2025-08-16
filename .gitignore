@@ -1,0 +1,38 @@
+# Operating System files
+.DS_Store          # macOS
+Thumbs.db          # Windows
+
+# Node.js files
+node_modules/
+
+# IDE/Editor files
+.vscode/           # Visual Studio Code settings
+.idea/             # JetBrains IDE (e.g., IntelliJ, PhpStorm) settings
+
+# Logs
+*.log
+
+# Build files
+/dist/
+build/
+*.out
+
+# Dependency directories
+/vendor/
+bower_components/
+
+# Environment files
+.env              # Environment configuration (e.g., API keys, passwords)
+
+# Temporary files
+*.swp             # Vim temp files
+*~                # Backup files
+*.bak
+
+# Test coverage output
+/coverage/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
